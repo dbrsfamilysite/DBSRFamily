@@ -1,0 +1,955 @@
+.swathi-site {
+    --swathi-purple: #7654a8;
+    --swathi-purple-dark: #493366;
+    --swathi-lavender: #eee8f7;
+    --swathi-lavender-light: #f8f5fc;
+    --swathi-ink: #302a38;
+    --swathi-muted: #777080;
+    --swathi-border: #e9e3ef;
+    --swathi-white: #fff;
+
+    color: var(--swathi-ink);
+    background: var(--swathi-white);
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    overflow: hidden;
+}
+
+.swathi-site *,
+.swathi-site *::before,
+.swathi-site *::after {
+    box-sizing: border-box;
+}
+
+.swathi-site a {
+    text-decoration: none;
+}
+
+.swathi-header {
+    min-height: 82px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: #fff;
+    border-bottom: 1px solid var(--swathi-border);
+    position: relative;
+    z-index: 10;
+}
+
+.swathi-brand {
+    color: var(--swathi-purple);
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.swathi-navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.swathi-navigation a,
+.swathi-header-link {
+    color: #625a6c;
+    font-size: 13px;
+    font-weight: 600;
+    transition: color .2s ease;
+}
+
+.swathi-navigation a:hover,
+.swathi-header-link:hover {
+    color: var(--swathi-purple);
+}
+
+.swathi-header-link {
+    padding: 11px 20px;
+    color: var(--swathi-purple);
+    border: 1px solid #d9cbe9;
+    border-radius: 24px;
+}
+
+.swathi-menu-toggle {
+    display: none;
+}
+
+/* HERO */
+
+.swathi-hero {
+    min-height: 670px;
+    padding: 90px 10%;
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    align-items: center;
+    gap: 70px;
+    background:
+        radial-gradient(ellipse at 90% 15%, #eee5f8 0, transparent 38%),
+        linear-gradient(115deg, #fff 35%, #faf7fd 100%);
+}
+
+.swathi-hero-content {
+    max-width: 680px;
+}
+
+.swathi-eyebrow {
+    display: inline-block;
+    color: var(--swathi-purple);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+.swathi-hero h1 {
+    margin: 25px 0 14px;
+    color: var(--swathi-ink);
+    font-size: clamp(48px, 6.2vw, 78px);
+    line-height: 1.04;
+    letter-spacing: -4px;
+    font-weight: 800;
+}
+
+.swathi-hero h1 span {
+    display: block;
+    color: var(--swathi-purple);
+}
+
+.swathi-hero h2 {
+    margin: 22px 0;
+    font-size: clamp(17px, 2vw, 22px);
+    font-weight: 650;
+    color: #4e4558;
+}
+
+.swathi-hero h2 span {
+    color: #b6a4cc;
+    padding: 0 5px;
+}
+
+.swathi-hero-description {
+    max-width: 540px;
+    color: var(--swathi-muted);
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+.swathi-hero-actions,
+.swathi-contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.swathi-button {
+    min-height: 48px;
+    padding: 14px 23px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 28px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.swathi-button:hover {
+    transform: translateY(-2px);
+}
+
+.swathi-button-primary {
+    background: var(--swathi-purple);
+    color: #fff;
+    box-shadow: 0 8px 22px #7654a82c;
+}
+
+.swathi-button-primary:hover {
+    background: var(--swathi-purple-dark);
+    color: #fff;
+    box-shadow: 0 10px 26px #7654a83d;
+}
+
+.swathi-button-outline {
+    color: var(--swathi-purple-dark);
+    border: 1px solid #d8cbe7;
+    background: #fff;
+}
+
+.swathi-button-outline:hover {
+    background: var(--swathi-lavender-light);
+    color: var(--swathi-purple-dark);
+}
+
+.swathi-hero-highlights {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 55px;
+    padding-top: 25px;
+    border-top: 1px solid var(--swathi-border);
+}
+
+.swathi-hero-highlights div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.swathi-hero-highlights strong {
+    color: var(--swathi-purple-dark);
+    font-size: 19px;
+}
+
+.swathi-hero-highlights span {
+    color: var(--swathi-muted);
+    font-size: 11px;
+}
+
+.swathi-hero-visual {
+    position: relative;
+    width: 100%;
+    max-width: 390px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.swathi-photo-frame {
+    padding: 13px;
+    background: #fff;
+    border-radius: 190px 190px 30px 30px;
+    box-shadow: 0 25px 70px #49336620;
+}
+
+.swathi-profile-photo {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center 35%;
+    border-radius: 180px 180px 22px 22px;
+}
+
+.swathi-photo-caption {
+    margin-top: 18px;
+    text-align: center;
+    color: var(--swathi-purple);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.swathi-caption-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    margin-right: 8px;
+    border-radius: 50%;
+    background: #8c70b5;
+}
+
+.swathi-floating-card {
+    position: absolute;
+    right: -20px;
+    bottom: 75px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 19px;
+    background: #fff;
+    border: 1px solid var(--swathi-border);
+    border-radius: 13px;
+    box-shadow: 0 12px 35px #49336619;
+}
+
+.swathi-floating-icon {
+    width: 35px;
+    height: 35px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--swathi-lavender);
+    color: var(--swathi-purple);
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.swathi-floating-card div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.swathi-floating-card strong {
+    font-size: 12px;
+}
+
+.swathi-floating-card div span {
+    color: var(--swathi-muted);
+    font-size: 10px;
+}
+
+/* COMMON SECTIONS */
+
+.swathi-section {
+    padding: 100px 10%;
+    scroll-margin-top: 80px;
+}
+
+.swathi-section-heading {
+    max-width: 720px;
+    margin-bottom: 48px;
+}
+
+.swathi-section-heading h2 {
+    margin: 14px 0;
+    color: var(--swathi-ink);
+    font-size: clamp(31px, 4vw, 45px);
+    line-height: 1.2;
+    letter-spacing: -1.8px;
+}
+
+.swathi-section-heading > p {
+    color: var(--swathi-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ABOUT */
+
+.swathi-about {
+    background: #fff;
+}
+
+.swathi-about-content {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 70px;
+}
+
+.swathi-about-content p {
+    margin: 0 0 20px;
+    color: var(--swathi-muted);
+    font-size: 15px;
+    line-height: 1.95;
+}
+
+.swathi-about-content .swathi-lead {
+    color: var(--swathi-purple-dark);
+    font-size: 23px;
+    font-weight: 600;
+    line-height: 1.65;
+}
+
+/* EXPERTISE */
+
+.swathi-expertise {
+    background: var(--swathi-lavender-light);
+}
+
+.swathi-expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.swathi-expertise-card {
+    position: relative;
+    min-height: 270px;
+    padding: 29px;
+    background: #fff;
+    border: 1px solid var(--swathi-border);
+    border-radius: 16px;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.swathi-expertise-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px #49336612;
+}
+
+.swathi-featured-card {
+    border-color: #cbb9df;
+    background: linear-gradient(145deg, #fff, #faf6ff);
+}
+
+.swathi-card-number {
+    position: absolute;
+    top: 25px;
+    right: 27px;
+    color: #c6b6d8;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.swathi-card-icon,
+.swathi-project-icon {
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 20px;
+    border-radius: 13px;
+    background: var(--swathi-lavender);
+    color: var(--swathi-purple);
+    font-size: 24px;
+}
+
+.swathi-expertise-card h3,
+.swathi-project-card h3 {
+    margin: 0 0 10px;
+    color: var(--swathi-purple-dark);
+    font-size: 18px;
+}
+
+.swathi-expertise-card > p,
+.swathi-project-card > p {
+    margin: 0 0 20px;
+    color: var(--swathi-muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.swathi-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.swathi-tags span {
+    padding: 6px 10px;
+    border-radius: 20px;
+    background: #f1ecf7;
+    color: #65517e;
+    font-size: 10px;
+    font-weight: 650;
+}
+
+/* EXPERIENCE */
+
+.swathi-experience {
+    background: #fff;
+}
+
+.swathi-timeline {
+    position: relative;
+    max-width: 920px;
+    margin-left: 8px;
+    padding-left: 35px;
+    border-left: 2px solid #e9e0f1;
+}
+
+.swathi-experience-card {
+    position: relative;
+    margin-bottom: 28px;
+    padding: 30px;
+    border: 1px solid var(--swathi-border);
+    border-radius: 15px;
+    background: #fff;
+}
+
+.swathi-timeline-marker {
+    position: absolute;
+    top: 35px;
+    left: -44px;
+    width: 16px;
+    height: 16px;
+    border: 4px solid #fff;
+    border-radius: 50%;
+    background: var(--swathi-purple);
+    box-shadow: 0 0 0 2px #cdbce0;
+}
+
+.swathi-experience-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.swathi-period {
+    color: var(--swathi-purple);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.swathi-experience-card h3 {
+    margin: 8px 0 5px;
+    color: var(--swathi-ink);
+    font-size: 21px;
+}
+
+.swathi-experience-card h4 {
+    margin: 0;
+    color: var(--swathi-purple);
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.swathi-role-label {
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: var(--swathi-lavender);
+    color: var(--swathi-purple-dark);
+    font-size: 9px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+.swathi-experience-card ul {
+    padding-left: 19px;
+    margin: 20px 0;
+}
+
+.swathi-experience-card li {
+    padding: 0 0 9px 3px;
+    color: var(--swathi-muted);
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+.swathi-impact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0;
+}
+
+.swathi-impact-grid div {
+    padding: 17px;
+    border-radius: 12px;
+    background: var(--swathi-lavender-light);
+}
+
+.swathi-impact-grid strong {
+    display: block;
+    color: var(--swathi-purple);
+    font-size: 28px;
+}
+
+.swathi-impact-grid span {
+    display: block;
+    margin-top: 5px;
+    color: var(--swathi-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.swathi-client-note {
+    color: var(--swathi-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* PROJECTS */
+
+.swathi-projects {
+    background: var(--swathi-lavender-light);
+}
+
+.swathi-project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.swathi-project-card {
+    padding: 35px;
+    background: #fff;
+    border: 1px solid var(--swathi-border);
+    border-radius: 17px;
+}
+
+.swathi-project-index {
+    color: var(--swathi-purple);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.swathi-project-icon {
+    margin-top: 22px;
+}
+
+.swathi-project-status {
+    display: inline-block;
+    margin-top: 23px;
+    color: var(--swathi-purple);
+    font-size: 11px;
+    font-weight: 750;
+}
+
+/* CREDENTIALS */
+
+.swathi-credentials {
+    background: #fff;
+}
+
+.swathi-credentials-grid {
+    display: grid;
+    grid-template-columns: 1.3fr .7fr;
+    gap: 24px;
+}
+
+.swathi-credential-panel,
+.swathi-education-panel {
+    padding: 32px;
+    border: 1px solid var(--swathi-border);
+    border-radius: 16px;
+    background: #fff;
+}
+
+.swathi-credential-panel > h3 {
+    margin: 0 0 25px;
+    color: var(--swathi-purple-dark);
+    font-size: 21px;
+}
+
+.swathi-credential {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--swathi-border);
+}
+
+.swathi-credential:last-child {
+    border-bottom: 0;
+}
+
+.swathi-credential-mark {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: var(--swathi-lavender);
+    color: var(--swathi-purple);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.swathi-credential div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.swathi-credential strong {
+    color: var(--swathi-ink);
+    font-size: 13px;
+}
+
+.swathi-credential div span {
+    color: var(--swathi-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.swathi-education-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: var(--swathi-lavender-light);
+}
+
+.swathi-education-icon {
+    margin: 35px 0 15px;
+    color: var(--swathi-purple);
+    font-size: 45px;
+}
+
+.swathi-education-panel h3 {
+    color: var(--swathi-purple-dark);
+    font-size: 23px;
+    line-height: 1.4;
+}
+
+.swathi-education-panel p,
+.swathi-education-year {
+    color: var(--swathi-muted);
+    font-size: 13px;
+}
+
+/* CONTACT */
+
+.swathi-contact {
+    padding: 100px 10%;
+    text-align: center;
+    background:
+        radial-gradient(ellipse at 50% 0%, #72509b 0, transparent 65%),
+        #44315e;
+    color: #fff;
+    scroll-margin-top: 80px;
+}
+
+.swathi-contact .swathi-eyebrow {
+    color: #e5d5f7;
+}
+
+.swathi-contact h2 {
+    margin: 20px 0;
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+
+.swathi-contact h2 span {
+    color: #ddc9f4;
+}
+
+.swathi-contact > p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #e0d8e9;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.swathi-contact-actions {
+    justify-content: center;
+}
+
+.swathi-contact .swathi-button-outline {
+    border-color: #c9b8dc;
+    background: transparent;
+    color: #fff;
+}
+
+.swathi-contact .swathi-button-outline:hover {
+    background: #ffffff16;
+}
+
+.swathi-contact-email {
+    margin-top: 28px;
+    color: #e4d9f0;
+    font-size: 12px;
+}
+
+/* FOOTER */
+
+.swathi-footer {
+    min-height: 90px;
+    padding: 20px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    background: #fff;
+}
+
+.swathi-footer > span {
+    color: var(--swathi-muted);
+    font-size: 11px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .swathi-hero {
+        padding: 75px 7%;
+        gap: 35px;
+    }
+
+    .swathi-section {
+        padding: 80px 7%;
+    }
+
+    .swathi-expertise-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .swathi-header {
+        padding: 0 7%;
+    }
+
+    .swathi-navigation {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 720px) {
+    .swathi-header {
+        min-height: 72px;
+        padding: 0 6%;
+    }
+
+    .swathi-menu-toggle {
+        width: 42px;
+        height: 42px;
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        border: 1px solid var(--swathi-border);
+        border-radius: 10px;
+        background: #fff;
+    }
+
+    .swathi-menu-toggle span {
+        height: 2px;
+        width: 100%;
+        background: var(--swathi-purple);
+    }
+
+    .swathi-navigation {
+        position: absolute;
+        top: 71px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 6% 18px;
+        background: #fff;
+        border-bottom: 1px solid var(--swathi-border);
+        box-shadow: 0 15px 20px #4933660d;
+    }
+
+    .swathi-navigation.is-open {
+        display: flex;
+    }
+
+    .swathi-navigation a {
+        padding: 13px 0;
+        border-bottom: 1px solid var(--swathi-border);
+    }
+
+    .swathi-header-link {
+        display: none;
+    }
+
+    .swathi-hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7% 55px;
+        text-align: center;
+    }
+
+    .swathi-hero-content {
+        margin: 0 auto;
+    }
+
+    .swathi-hero h1 {
+        font-size: clamp(48px, 12vw, 68px);
+        letter-spacing: -2.5px;
+    }
+
+    .swathi-hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .swathi-hero-actions,
+    .swathi-hero-highlights {
+        justify-content: center;
+    }
+
+    .swathi-hero-highlights {
+        gap: 22px;
+    }
+
+    .swathi-hero-visual {
+        max-width: 320px;
+        margin-top: 10px;
+    }
+
+    .swathi-floating-card {
+        right: -5px;
+    }
+
+    .swathi-section {
+        padding: 70px 7%;
+    }
+
+    .swathi-about-content,
+    .swathi-credentials-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .swathi-about-content .swathi-lead {
+        font-size: 20px;
+    }
+
+    .swathi-expertise-grid,
+    .swathi-project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .swathi-expertise-card {
+        min-height: auto;
+    }
+
+    .swathi-experience-card {
+        padding: 23px 19px;
+    }
+
+    .swathi-experience-top {
+        flex-direction: column;
+    }
+
+    .swathi-impact-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .swathi-timeline {
+        padding-left: 24px;
+    }
+
+    .swathi-timeline-marker {
+        left: -33px;
+    }
+
+    .swathi-contact {
+        padding: 75px 7%;
+    }
+
+    .swathi-footer {
+        padding: 24px 7%;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 420px) {
+    .swathi-hero-actions,
+    .swathi-contact-actions {
+        flex-direction: column;
+    }
+
+    .swathi-button {
+        width: 100%;
+    }
+
+    .swathi-hero-highlights {
+        gap: 15px;
+    }
+
+    .swathi-hero-highlights strong {
+        font-size: 16px;
+    }
+
+    .swathi-hero-highlights span {
+        font-size: 10px;
+    }
+
+    .swathi-floating-card {
+        right: -12px;
+        padding: 11px;
+    }
+
+    .swathi-impact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .swathi-credential-panel,
+    .swathi-education-panel {
+        padding: 23px;
+    }
+}

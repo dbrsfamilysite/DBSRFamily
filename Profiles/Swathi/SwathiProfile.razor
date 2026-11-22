@@ -1,8 +1,632 @@
-@* @page "/SwathiViswanadhula.qa" *@
+@page "/SwathiViswanadhula.qa"
 
-<PageTitle>Swathi Viswanadhula | DBSRFamily</PageTitle>
+<PageTitle>Swathi Viswanadhula | QA Lead & Quality Engineering</PageTitle>
 
-<div class="profile-placeholder">
-    <h1>Swathi Viswanadhula</h1>
-    <p>Professional profile coming soon.</p>
+<HeadContent>
+    <meta name="description"
+          content="Swathi Viswanadhula is a QA Lead with 10+ years of experience in manual testing, test automation, API testing, quality engineering and test management." />
+    <meta name="author" content="Swathi Viswanadhula" />
+    <meta property="og:type" content="profile" />
+    <meta property="og:title" content="Swathi Viswanadhula | QA Lead" />
+    <meta property="og:description"
+          content="QA Leadership, Manual Testing, Automation Engineering and Quality Excellence." />
+    <meta property="og:url"
+          content="https://dbsrfamily.site/SwathiViswanadhula.qa/" />
+    <meta property="og:image"
+          content="https://dbsrfamily.site/images/swathi/swathi-profile.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="canonical"
+          href="https://dbsrfamily.site/SwathiViswanadhula.qa/" />
+</HeadContent>
+
+<div class="swathi-site">
+
+    <!-- NAVIGATION -->
+    <header class="swathi-header">
+        <a class="swathi-brand" href="#home">SV.</a>
+
+        <button class="swathi-menu-toggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="@isMobileMenuOpen"
+                @onclick="ToggleMobileMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="swathi-navigation @(isMobileMenuOpen ? "is-open" : "")"
+             aria-label="Profile navigation">
+            <a href="#about" @onclick="CloseMobileMenu">About</a>
+            <a href="#expertise" @onclick="CloseMobileMenu">Expertise</a>
+            <a href="#experience" @onclick="CloseMobileMenu">Experience</a>
+            <a href="#projects" @onclick="CloseMobileMenu">Projects</a>
+            <a href="#contact" @onclick="CloseMobileMenu">Contact</a>
+        </nav>
+
+        <a class="swathi-header-link"
+           href="https://www.linkedin.com/in/swathi-viswanadhula-4756711b1/"
+           target="_blank"
+           rel="noopener noreferrer">
+            LinkedIn ↗
+        </a>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section id="home" class="swathi-hero">
+            <div class="swathi-hero-content">
+                <span class="swathi-eyebrow">
+                    QUALITY ENGINEERING · TEST AUTOMATION · QA LEADERSHIP
+                </span>
+
+                <h1>
+                    Swathi
+                    <span>Viswanadhula.</span>
+                </h1>
+
+                <h2>QA Lead <span>|</span> Manual & Automation Testing</h2>
+
+                <p class="swathi-hero-description">
+                    Driving software quality through thoughtful test strategy,
+                    hands-on manual testing, scalable automation and
+                    collaborative quality engineering.
+                </p>
+
+                <div class="swathi-hero-actions">
+                    <a class="swathi-button swathi-button-primary"
+                       href="#experience">
+                        Explore my experience
+                    </a>
+
+                    <a class="swathi-button swathi-button-outline"
+                       href="#contact">
+                        Let's connect
+                    </a>
+                </div>
+
+                <div class="swathi-hero-highlights">
+                    <div>
+                        <strong>10+</strong>
+                        <span>Years of experience</span>
+                    </div>
+                    <div>
+                        <strong>Manual</strong>
+                        <span>Testing expertise</span>
+                    </div>
+                    <div>
+                        <strong>Automation</strong>
+                        <span>Quality engineering</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swathi-hero-visual">
+                <div class="swathi-photo-frame">
+                    <img src="images/swathi/swathi-profile.png"
+                         alt="Swathi Viswanadhula - QA Lead"
+                         class="swathi-profile-photo" />
+                </div>
+                <div class="swathi-photo-caption">
+                    <span class="swathi-caption-dot"></span>
+                    QUALITY WITH PURPOSE
+                </div>
+                <div class="swathi-floating-card">
+                    <span class="swathi-floating-icon">✓</span>
+                    <div>
+                        <strong>Quality first</strong>
+                        <span>Every release. Every detail.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section id="about" class="swathi-section swathi-about">
+            <div class="swathi-section-heading">
+                <span class="swathi-eyebrow">01 / ABOUT ME</span>
+                <h2>Building confidence through quality.</h2>
+            </div>
+
+            <div class="swathi-about-content">
+                <div>
+                    <p class="swathi-lead">
+                        I am Swathi Viswanadhula, a QA Lead with more than
+                        10 years of experience in software quality assurance,
+                        manual testing, test automation and quality engineering.
+                    </p>
+                </div>
+
+                <div>
+                    <p>
+                        My experience spans banking and financial services,
+                        healthcare, retail and enterprise applications. I have
+                        worked across the complete software testing lifecycle,
+                        from requirement analysis and test planning to execution,
+                        defect management and release readiness.
+                    </p>
+
+                    <p>
+                        I combine hands-on testing with automation engineering
+                        using Playwright, Selenium, Java, JavaScript and
+                        TypeScript. My work also includes API testing,
+                        database validation, performance testing and
+                        CI/CD-integrated test execution.
+                    </p>
+
+                    <p>
+                        I enjoy collaborating with cross-functional teams,
+                        mentoring QA engineers and building practical testing
+                        strategies that improve product quality and delivery
+                        confidence.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERTISE -->
+        <section id="expertise" class="swathi-section swathi-expertise">
+            <div class="swathi-section-heading">
+                <span class="swathi-eyebrow">02 / CORE EXPERTISE</span>
+                <h2>Quality at every level.</h2>
+                <p>
+                    A balanced approach to manual testing, automation,
+                    technical validation and QA leadership.
+                </p>
+            </div>
+
+            <div class="swathi-expertise-grid">
+                <article class="swathi-expertise-card">
+                    <span class="swathi-card-number">01</span>
+                    <div class="swathi-card-icon">🤖</div>
+                    <h3>AI Testing & Quality Engineering</h3>
+                    <p>
+                        Validating AI-powered applications for accuracy, reliability,
+                        consistency and responsible behavior. Experienced in evaluating
+                        AI-generated responses, identifying hallucinations, testing
+                        edge cases and assessing AI application quality.
+                    </p>
+                    <div class="swathi-tags">
+                        <span>AI Testing</span>
+                        <span>LLM Testing</span>
+                        <span>Prompt Validation</span>
+                        <span>Hallucination Testing</span>
+                        <span>Response Accuracy</span>
+                        <span>AI Quality Assurance</span>
+                    </div>
+                </article>
+                <article class="swathi-expertise-card">
+                    <span class="swathi-card-number">01</span>
+                    <div class="swathi-card-icon">◎</div>
+                    <h3>Manual Testing</h3>
+                    <p>
+                        Thorough functional and business-focused testing
+                        across the application lifecycle.
+                    </p>
+                    <div class="swathi-tags">
+                        <span>Functional</span>
+                        <span>Regression</span>
+                        <span>Integration</span>
+                        <span>UAT</span>
+                        <span>End-to-End</span>
+                        <span>Exploratory</span>
+                    </div>
+                </article>
+
+                <article class="swathi-expertise-card swathi-featured-card">
+                    <span class="swathi-card-number">02</span>
+                    <div class="swathi-card-icon">⌘</div>
+                    <h3>Test Automation</h3>
+                    <p>
+                        Designing reusable automation frameworks and
+                        reliable regression suites.
+                    </p>
+                    <div class="swathi-tags">
+                        <span>Playwright</span>
+                        <span>Selenium</span>
+                        <span>Java</span>
+                        <span>TypeScript</span>
+                        <span>JavaScript</span>
+                        <span>Cucumber</span>
+                        <span>TestNG</span>
+                    </div>
+                </article>
+
+                <article class="swathi-expertise-card">
+                    <span class="swathi-card-number">03</span>
+                    <div class="swathi-card-icon">↔</div>
+                    <h3>API & Integration Testing</h3>
+                    <p>
+                        Validating service integrations, API contracts,
+                        authentication and backend behavior.
+                    </p>
+                    <div class="swathi-tags">
+                        <span>Postman</span>
+                        <span>REST Assured</span>
+                        <span>SoapUI</span>
+                        <span>REST APIs</span>
+                        <span>Microservices</span>
+                    </div>
+                </article>
+
+                <article class="swathi-expertise-card">
+                    <span class="swathi-card-number">04</span>
+                    <div class="swathi-card-icon">◷</div>
+                    <h3>Performance Testing</h3>
+                    <p>
+                        Evaluating application behavior, responsiveness
+                        and scalability under workload.
+                    </p>
+                    <div class="swathi-tags">
+                        <span>JMeter</span>
+                        <span>Load Testing</span>
+                        <span>Stress Testing</span>
+                        <span>Volume Testing</span>
+                    </div>
+                </article>
+
+                <article class="swathi-expertise-card">
+                    <span class="swathi-card-number">05</span>
+                    <div class="swathi-card-icon">▤</div>
+                    <h3>Database Testing</h3>
+                    <p>
+                        Backend validation, data reconciliation and
+                        transactional data integrity.
+                    </p>
+                    <div class="swathi-tags">
+                        <span>SQL</span>
+                        <span>Oracle</span>
+                        <span>SQL Server</span>
+                        <span>PostgreSQL</span>
+                        <span>DB2</span>
+                        <span>MongoDB</span>
+                    </div>
+                </article>
+
+                <article class="swathi-expertise-card">
+                    <span class="swathi-card-number">06</span>
+                    <div class="swathi-card-icon">✧</div>
+                    <h3>QA Leadership</h3>
+                    <p>
+                        Test strategy, quality governance, team collaboration
+                        and continuous improvement.
+                    </p>
+                    <div class="swathi-tags">
+                        <span>Test Strategy</span>
+                        <span>Test Planning</span>
+                        <span>Defect Management</span>
+                        <span>Agile</span>
+                        <span>Mentoring</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="swathi-section swathi-experience">
+            <div class="swathi-section-heading">
+                <span class="swathi-eyebrow">03 / PROFESSIONAL JOURNEY</span>
+                <h2>Experience that makes a difference.</h2>
+                <p>
+                    Quality engineering experience across financial services,
+                    healthcare and enterprise technology.
+                </p>
+            </div>
+
+            <div class="swathi-timeline">
+
+                <article class="swathi-experience-card">
+                    <div class="swathi-timeline-marker"></div>
+                    <div class="swathi-experience-top">
+                        <div>
+                            <span class="swathi-period">NOV 2025 – OCT 2026</span>
+                            <h3>Application Packaging Lead in Test</h3>
+                            <h4>JPMorgan Chase & Co. · Dallas, TX</h4>
+                        </div>
+                        <span class="swathi-role-label">QA LEADERSHIP</span>
+                    </div>
+                    <div class="swathi-impact-grid">
+                        <div>
+                            <strong>80%</strong>
+                            <span>Automation coverage across critical workflows</span>
+                        </div>
+                        <div>
+                            <strong>60%</strong>
+                            <span>Reduction in regression testing effort</span>
+                        </div>
+                    </div>
+                    <ul>
+                        <li>
+                            Designed and executed test strategies for
+                            enterprise scheduling applications.
+                        </li>
+                        <li>
+                            Built and maintained UI and API automation
+                            using Playwright, JavaScript and TypeScript.
+                        </li>
+                        <li>
+                            Integrated automated tests into Azure DevOps
+                            and GitHub Actions pipelines.
+                        </li>
+                        <li>
+                            Performed manual, API, SQL and end-to-end
+                            validation across business workflows.
+                        </li>
+                    </ul>
+                    <div class="swathi-tags">
+                        <span>Playwright</span>
+                        <span>TypeScript</span>
+                        <span>SQL Server</span>
+                        <span>Postman</span>
+                        <span>Azure DevOps</span>
+                    </div>
+                </article>
+
+                <article class="swathi-experience-card">
+                    <div class="swathi-timeline-marker"></div>
+                    <div class="swathi-experience-top">
+                        <div>
+                            <span class="swathi-period">OCT 2022 – OCT 2025</span>
+                            <h3>Software Test Engineer</h3>
+                            <h4>Blue Cross Blue Shield · Florida</h4>
+                        </div>
+                    </div>
+                    <ul>
+                        <li>
+                            Developed enterprise automation frameworks
+                            using Selenium WebDriver, Java and Cucumber BDD.
+                        </li>
+                        <li>
+                            Performed API testing using Postman and SoapUI
+                            and performance testing using Apache JMeter.
+                        </li>
+                        <li>
+                            Integrated automated test suites into Jenkins
+                            CI/CD pipelines.
+                        </li>
+                        <li>
+                            Performed database validation and collaborated
+                            with cross-functional teams on quality delivery.
+                        </li>
+                    </ul>
+                    <div class="swathi-tags">
+                        <span>Selenium</span>
+                        <span>Java</span>
+                        <span>Cucumber</span>
+                        <span>JMeter</span>
+                        <span>Jenkins</span>
+                    </div>
+                </article>
+
+                <article class="swathi-experience-card">
+                    <div class="swathi-timeline-marker"></div>
+                    <div class="swathi-experience-top">
+                        <div>
+                            <span class="swathi-period">JUN 2022 – SEP 2022</span>
+                            <h3>UAT Engineer</h3>
+                            <h4>Wells Fargo · India</h4>
+                        </div>
+                    </div>
+                    <ul>
+                        <li>
+                            Designed and executed test plans for enterprise
+                            banking applications.
+                        </li>
+                        <li>
+                            Validated customer onboarding, authentication,
+                            transaction processing and reporting workflows.
+                        </li>
+                        <li>
+                            Performed SQL-based backend validation and
+                            API testing using Postman and SoapUI.
+                        </li>
+                        <li>
+                            Supported business UAT, defect triage and
+                            release readiness.
+                        </li>
+                    </ul>
+                    <div class="swathi-tags">
+                        <span>UAT</span>
+                        <span>SQL</span>
+                        <span>Postman</span>
+                        <span>SoapUI</span>
+                        <span>Jira</span>
+                    </div>
+                </article>
+
+                <article class="swathi-experience-card">
+                    <div class="swathi-timeline-marker"></div>
+                    <div class="swathi-experience-top">
+                        <div>
+                            <span class="swathi-period">APR 2015 – MAY 2022</span>
+                            <h3>Senior QA Engineer</h3>
+                            <h4>WinWire Technologies · India</h4>
+                        </div>
+                    </div>
+                    <p class="swathi-client-note">
+                        Enterprise client engagements included Austin
+                        Industries, DeLaRue, Tesla Motors, PAHC and Elanco.
+                    </p>
+                    <ul>
+                        <li>
+                            Led manual and automation QA delivery for
+                            enterprise applications.
+                        </li>
+                        <li>
+                            Worked in QA Lead and Business Analyst capacities,
+                            contributing to requirements, UAT planning
+                            and estimation.
+                        </li>
+                        <li>
+                            Developed reusable regression assets and
+                            performed API testing using Postman and REST Assured.
+                        </li>
+                        <li>
+                            Mentored QA engineers and supported test
+                            strategy, defect triage and stakeholder reporting.
+                        </li>
+                    </ul>
+                    <div class="swathi-tags">
+                        <span>QA Leadership</span>
+                        <span>Automation</span>
+                        <span>API Testing</span>
+                        <span>UAT</span>
+                        <span>Agile</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="swathi-section swathi-projects">
+            <div class="swathi-section-heading">
+                <span class="swathi-eyebrow">04 / FEATURED WORK</span>
+                <h2>Practical quality engineering.</h2>
+                <p>
+                    Independent portfolio projects demonstrating testing
+                    strategy, automation and quality engineering practices.
+                </p>
+            </div>
+
+            <div class="swathi-project-grid">
+                <article class="swathi-project-card">
+                    <span class="swathi-project-index">PROJECT 01</span>
+                    <div class="swathi-project-icon">⌘</div>
+                    <h3>Enterprise Test Automation Framework</h3>
+                    <p>
+                        A planned demonstration of reusable UI and API
+                        automation, test organization, reporting and
+                        continuous integration.
+                    </p>
+                    <div class="swathi-tags">
+                        <span>Playwright</span>
+                        <span>TypeScript</span>
+                        <span>API Testing</span>
+                        <span>GitHub Actions</span>
+                    </div>
+                    <span class="swathi-project-status">Portfolio project in development</span>
+                </article>
+
+                <article class="swathi-project-card">
+                    <span class="swathi-project-index">PROJECT 02</span>
+                    <div class="swathi-project-icon">◷</div>
+                    <h3>API Performance & Quality Platform</h3>
+                    <p>
+                        A planned demonstration of API validation,
+                        database checks, performance testing and
+                        quality reporting.
+                    </p>
+                    <div class="swathi-tags">
+                        <span>Postman</span>
+                        <span>JMeter</span>
+                        <span>SQL</span>
+                        <span>REST APIs</span>
+                    </div>
+                    <span class="swathi-project-status">Portfolio project in development</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS & EDUCATION -->
+        <section id="credentials" class="swathi-section swathi-credentials">
+            <div class="swathi-section-heading">
+                <span class="swathi-eyebrow">05 / CREDENTIALS</span>
+                <h2>Learning. Growing. Improving.</h2>
+            </div>
+
+            <div class="swathi-credentials-grid">
+                <div class="swathi-credential-panel">
+                    <h3>Certifications</h3>
+                    <article class="swathi-credential">
+                        <span class="swathi-credential-mark">ISTQB</span>
+                        <div>
+                            <strong>ISTQB Certified Tester – Foundation Level</strong>
+                            <span>Software Testing Certification</span>
+                        </div>
+                    </article>
+                    <article class="swathi-credential">
+                        <span class="swathi-credential-mark">MCP</span>
+                        <div>
+                            <strong>Microsoft Certified Professional</strong>
+                            <span>Power Platform and Dynamics 365 Core (MB-200/AZ-200)</span>
+                        </div>
+                    </article>
+                    <article class="swathi-credential">
+                        <span class="swathi-credential-mark">V</span>
+                        <div>
+                            <strong>V-Skills Certified Software Testing Professional</strong>
+                            <span>Software Testing</span>
+                        </div>
+                    </article>
+                    <article class="swathi-credential">
+                        <span class="swathi-credential-mark">IN</span>
+                        <div>
+                            <strong>Holding Your Team Accountable</strong>
+                            <span>LinkedIn Learning</span>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="swathi-education-panel">
+                    <span class="swathi-eyebrow">EDUCATION</span>
+                    <div class="swathi-education-icon">✧</div>
+                    <h3>Master of Computer Applications</h3>
+                    <p>Osmania University, India</p>
+                    <span class="swathi-education-year">2010</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="swathi-contact">
+            <span class="swathi-eyebrow">06 / LET'S CONNECT</span>
+            <h2>Let's make quality<br /><span>our shared standard.</span></h2>
+            <p>
+                Interested in connecting about QA leadership,
+                software testing, automation engineering or
+                quality-focused opportunities? I'd be happy to connect.
+            </p>
+
+            <div class="swathi-contact-actions">
+                <a class="swathi-button swathi-button-primary"
+                   href="mailto:swathisriramoju87@gmail.com?subject=Professional%20Inquiry%20-%20Swathi%20Viswanadhula">
+                    Email Swathi ↗
+                </a>
+                <a class="swathi-button swathi-button-outline"
+                   href="https://www.linkedin.com/in/swathi-viswanadhula-4756711b1/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Connect on LinkedIn ↗
+                </a>
+            </div>
+
+            <div class="swathi-contact-email">
+                swathisriramoju87@gmail.com
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="swathi-footer">
+        <a class="swathi-brand" href="#home">SV.</a>
+        <span>© @DateTime.Now.Year Swathi Viswanadhula</span>
+        <span>Quality with purpose.</span>
+    </footer>
+
 </div>
+
+@code {
+    private bool isMobileMenuOpen;
+
+    private void ToggleMobileMenu()
+    {
+        isMobileMenuOpen = !isMobileMenuOpen;
+    }
+
+    private void CloseMobileMenu()
+    {
+        isMobileMenuOpen = false;
+    }
+}
