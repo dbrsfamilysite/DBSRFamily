@@ -651,3 +651,176 @@
         padding: 22px;
     }
 }
+
+
+/* Enhanced Hero Section */
+
+.deva-hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.deva-hero::before {
+    content: "";
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    top: -180px;
+    left: -180px;
+    background: radial-gradient(
+        circle,
+        rgba(66, 214, 197, 0.09),
+        transparent 70%
+    );
+    pointer-events: none;
+    z-index: -1;
+}
+
+.deva-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.deva-hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #42d6c5;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.deva-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #42d6c5;
+    box-shadow: 0 0 12px rgba(66, 214, 197, 0.8);
+}
+
+.deva-hero-label > span:not(.deva-status-dot) {
+    color: rgba(237, 244, 252, 0.35);
+}
+
+.deva-hero h1 {
+    font-size: clamp(38px, 5vw, 66px);
+    line-height: 1.12;
+    letter-spacing: -2.5px;
+    font-weight: 850;
+    margin: 0 0 26px;
+}
+
+.deva-hero-highlight {
+    background: linear-gradient(90deg, #42d6c5, #65a9ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.deva-hero-description {
+    max-width: 580px;
+    color: #d2dce8;
+    font-size: 16px;
+    line-height: 1.85;
+    margin-bottom: 12px;
+}
+
+.deva-hero-description strong {
+    color: #ffffff;
+}
+
+.deva-hero-description.secondary {
+    color: var(--deva-muted);
+    font-size: 14px;
+}
+
+.deva-hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0 30px;
+}
+
+.deva-hero-tags span {
+    padding: 9px 13px;
+    border: 1px solid rgba(66, 214, 197, 0.2);
+    background: rgba(66, 214, 197, 0.06);
+    color: #b9eee7;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.deva-actions {
+    margin-top: 5px;
+}
+
+.deva-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 800;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.deva-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(66, 214, 197, 0.2);
+}
+
+.deva-button span {
+    font-size: 18px;
+}
+
+.deva-hero-motto {
+    margin-top: 30px;
+    color: #8ea3b8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 850px) {
+    .deva-hero h1 {
+        font-size: clamp(36px, 7vw, 54px);
+    }
+
+    .deva-hero-description {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 600px) {
+    .deva-hero-label {
+        font-size: 9px;
+        letter-spacing: 1.2px;
+        flex-wrap: wrap;
+    }
+
+    .deva-hero h1 {
+        font-size: 39px;
+        letter-spacing: -1.5px;
+    }
+
+    .deva-hero-tags {
+        gap: 7px;
+    }
+
+    .deva-hero-tags span {
+        font-size: 10px;
+        padding: 8px 10px;
+    }
+
+    .deva-hero-motto {
+        line-height: 1.7;
+    }
+}
