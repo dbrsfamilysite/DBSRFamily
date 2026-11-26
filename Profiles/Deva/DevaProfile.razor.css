@@ -1,0 +1,653 @@
+
+.deva-site {
+    --deva-bg: #080f1d;
+    --deva-surface: #101c2e;
+    --deva-surface-light: #14243a;
+    --deva-text: #edf4fc;
+    --deva-muted: #9aabc0;
+    --deva-accent: #42d6c5;
+    --deva-blue: #65a9ff;
+    background: var(--deva-bg);
+    color: var(--deva-text);
+    min-height: 100vh;
+    font-family: Inter, "Segoe UI", sans-serif;
+    overflow: hidden;
+}
+
+.deva-site * {
+    box-sizing: border-box;
+}
+
+.deva-site a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.deva-header {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 26px 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(154, 171, 192, 0.12);
+}
+
+.deva-brand {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.deva-brand span,
+.deva-avatar span {
+    color: var(--deva-accent);
+}
+
+.deva-header nav {
+    display: flex;
+    gap: 27px;
+}
+
+.deva-header nav a {
+    color: var(--deva-muted);
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.deva-header nav a:hover {
+    color: var(--deva-accent);
+}
+
+.deva-hero {
+    max-width: 1180px;
+    min-height: 590px;
+    margin: 0 auto;
+    padding: 95px 28px 100px;
+    display: grid;
+    grid-template-columns: 1.3fr 0.7fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.deva-eyebrow {
+    display: inline-block;
+    color: var(--deva-accent);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.deva-hero h1 {
+    font-size: clamp(42px, 6vw, 69px);
+    line-height: 1.08;
+    letter-spacing: -2.8px;
+    margin: 0 0 25px;
+    font-weight: 800;
+}
+
+.deva-hero h1 span {
+    color: var(--deva-accent);
+}
+
+.deva-hero-content > p {
+    max-width: 590px;
+    color: var(--deva-muted);
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 32px;
+}
+
+.deva-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.deva-button {
+    display: inline-block;
+    background: var(--deva-accent);
+    color: #06151c !important;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 15px 23px;
+    border-radius: 7px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.deva-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(66, 214, 197, 0.2);
+}
+
+.deva-text-link {
+    color: var(--deva-text) !important;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.deva-text-link:hover {
+    color: var(--deva-accent) !important;
+}
+
+.deva-avatar-wrap {
+    min-height: 340px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-direction: column;
+}
+
+.deva-avatar {
+    width: 235px;
+    height: 235px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, #173b51, #10243b 65%, #0c1729);
+    border: 2px solid rgba(66, 214, 197, 0.65);
+    box-shadow: 0 0 65px rgba(66, 214, 197, 0.12),
+                inset 0 0 35px rgba(101, 169, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 105px;
+    font-weight: 800;
+    letter-spacing: -8px;
+    z-index: 2;
+}
+
+.deva-orbit {
+    position: absolute;
+    border: 1px solid rgba(101, 169, 255, 0.22);
+    border-radius: 50%;
+    transform: rotate(-25deg);
+}
+
+.orbit-one {
+    width: 310px;
+    height: 150px;
+}
+
+.orbit-two {
+    width: 360px;
+    height: 205px;
+    transform: rotate(45deg);
+    border-color: rgba(66, 214, 197, 0.18);
+}
+
+.deva-avatar-caption {
+    z-index: 2;
+    margin-top: 35px;
+    color: var(--deva-muted);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.deva-section {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 82px 28px;
+}
+
+.deva-section h2 {
+    font-size: clamp(29px, 4vw, 42px);
+    letter-spacing: -1.3px;
+    margin: 0 0 20px;
+}
+
+.deva-section-intro {
+    max-width: 760px;
+    color: var(--deva-muted);
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 0 0 38px;
+}
+
+#about {
+    border-top: 1px solid rgba(154, 171, 192, 0.12);
+    border-bottom: 1px solid rgba(154, 171, 192, 0.12);
+}
+
+.deva-timeline {
+    border-left: 1px solid rgba(66, 214, 197, 0.45);
+    margin: 38px 0 0 8px;
+}
+
+.deva-timeline-item {
+    position: relative;
+    padding: 0 0 35px 30px;
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 20px;
+}
+
+.deva-timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.deva-timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -6px;
+    top: 5px;
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+    background: var(--deva-accent);
+    box-shadow: 0 0 12px rgba(66, 214, 197, 0.5);
+}
+
+.deva-timeline-item > span {
+    color: var(--deva-accent);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.deva-timeline-item h3 {
+    margin: 0 0 7px;
+    font-size: 17px;
+}
+
+.deva-timeline-item p {
+    margin: 0;
+    color: var(--deva-muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.deva-interest-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 17px;
+    margin-top: 35px;
+}
+
+.deva-interest-grid article {
+    background: var(--deva-surface);
+    border: 1px solid rgba(154, 171, 192, 0.12);
+    border-radius: 10px;
+    padding: 27px 24px;
+    min-height: 190px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.deva-interest-grid article:hover {
+    transform: translateY(-4px);
+    border-color: rgba(66, 214, 197, 0.55);
+}
+
+.deva-interest-grid article > span {
+    color: var(--deva-accent);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.deva-interest-grid h3 {
+    font-size: 17px;
+    margin: 22px 0 10px;
+}
+
+.deva-interest-grid p {
+    color: var(--deva-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.deva-empty-card {
+    background: linear-gradient(120deg, var(--deva-surface), var(--deva-surface-light));
+    border: 1px dashed rgba(66, 214, 197, 0.4);
+    border-radius: 12px;
+    padding: 38px;
+    text-align: center;
+}
+
+.deva-code-icon {
+    color: var(--deva-accent);
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.deva-empty-card h3 {
+    font-size: 20px;
+    margin: 18px 0 10px;
+}
+
+.deva-empty-card p {
+    color: var(--deva-muted);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.deva-empty-card a {
+    color: var(--deva-accent);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.deva-tutorial-card {
+    background: linear-gradient(115deg, #112a3b, #12213a);
+    border: 1px solid rgba(66, 214, 197, 0.22);
+    border-radius: 12px;
+    padding: 38px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.deva-channel-label {
+    color: var(--deva-accent);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.deva-tutorial-card h3 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.deva-tutorial-card p {
+    color: var(--deva-muted);
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.deva-future {
+    text-align: center;
+    background: radial-gradient(ellipse at center, rgba(26, 69, 82, 0.28), transparent 70%);
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.deva-future p {
+    max-width: 700px;
+    margin: 0 auto;
+    color: var(--deva-muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.deva-footer {
+    border-top: 1px solid rgba(154, 171, 192, 0.12);
+    padding: 25px 28px;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1180px;
+    margin: 0 auto;
+    color: var(--deva-muted);
+    font-size: 12px;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+    .deva-hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 75px;
+        text-align: center;
+    }
+
+    .deva-hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .deva-actions {
+        justify-content: center;
+    }
+
+    .deva-interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .deva-avatar-wrap {
+        min-height: 300px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .deva-header {
+        padding: 20px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .deva-header nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 13px 19px;
+    }
+
+    .deva-header nav a {
+        font-size: 12px;
+    }
+
+    .deva-hero {
+        padding: 65px 22px 70px;
+    }
+
+    .deva-hero h1 {
+        font-size: 43px;
+        letter-spacing: -1.8px;
+    }
+
+    .deva-hero-content > p {
+        font-size: 14px;
+    }
+
+    .deva-avatar {
+        width: 185px;
+        height: 185px;
+        font-size: 82px;
+    }
+
+    .orbit-one {
+        width: 255px;
+        height: 125px;
+    }
+
+    .orbit-two {
+        width: 285px;
+        height: 165px;
+    }
+
+    .deva-section {
+        padding: 65px 22px;
+    }
+
+    .deva-interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .deva-timeline-item {
+        grid-template-columns: 1fr;
+        gap: 9px;
+        padding-bottom: 28px;
+    }
+
+    .deva-tutorial-card {
+        padding: 28px 23px;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .deva-empty-card {
+        padding: 30px 20px;
+    }
+
+    .deva-footer {
+        padding: 22px;
+        gap: 12px;
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* Creative Corner */
+
+.deva-creation-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 42px;
+}
+
+.deva-creation-card {
+    --card-accent: #42d6c5;
+    position: relative;
+    overflow: hidden;
+    min-height: 310px;
+    padding: 28px;
+    border-radius: 15px;
+    border: 1px solid rgba(154, 171, 192, 0.16);
+    background:
+        radial-gradient(ellipse at top right,
+            color-mix(in srgb, var(--card-accent) 17%, transparent),
+            transparent 65%),
+        linear-gradient(145deg, #14263a, #0d192a);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.deva-creation-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--card-accent);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.deva-creation-card.workbook {
+    --card-accent: #42d6c5;
+}
+
+.deva-creation-card.cookbook {
+    --card-accent: #ffb86b;
+}
+
+.deva-creation-card.editbook {
+    --card-accent: #a991ff;
+}
+
+.deva-creation-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.deva-creation-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    font-size: 27px;
+    background: color-mix(in srgb, var(--card-accent) 14%, transparent);
+    border: 1px solid color-mix(in srgb, var(--card-accent) 35%, transparent);
+}
+
+.deva-creation-number {
+    color: rgba(237, 244, 252, 0.25);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.deva-creation-category {
+    color: var(--card-accent);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.7px;
+}
+
+.deva-creation-card h3 {
+    font-size: 24px;
+    margin: 12px 0;
+    letter-spacing: -0.6px;
+}
+
+.deva-creation-card p {
+    color: var(--deva-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0 0 25px;
+}
+
+.deva-creation-link {
+    margin-top: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 17px;
+    border-top: 1px solid rgba(154, 171, 192, 0.15);
+    color: var(--card-accent) !important;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.deva-creation-link span {
+    font-size: 19px;
+    transition: transform 0.2s ease;
+}
+
+.deva-creation-link:hover span {
+    transform: translate(4px, -3px);
+}
+
+.deva-creative-future {
+    margin-top: 25px;
+    padding: 25px 28px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    border-radius: 12px;
+    background: rgba(101, 169, 255, 0.06);
+    border: 1px dashed rgba(101, 169, 255, 0.3);
+}
+
+.deva-creative-future > span {
+    font-size: 27px;
+}
+
+.deva-creative-future h3 {
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.deva-creative-future p {
+    color: var(--deva-muted);
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+    .deva-creation-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .deva-creation-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .deva-creation-card {
+        min-height: 285px;
+    }
+
+    .deva-creative-future {
+        padding: 22px;
+    }
+}
